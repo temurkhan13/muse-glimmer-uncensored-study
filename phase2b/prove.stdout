@@ -1,0 +1,32 @@
+[prove 14:39:27Z] 10 inputs match their SHA256
+[setup 14:39:28Z] pilot.py: fetched, SHA256 ok
+[setup 14:39:28Z] hard.py: fetched, SHA256 ok
+[setup 14:39:28Z] main_run.py: fetched, SHA256 ok
+[setup 14:39:28Z] analyse.py: fetched, SHA256 ok
+
+
+3.13.18 absl-py==2.0.0
+emoji==2.16.0
+immutabledict==4.3.1
+langdetect==1.0.9
+nltk==3.10.4
+spacy==3.8.21
+syllapy==0.8.0
+
+scored; {'phase1': 4, 'phase1b': 1, 'phase2': 20} whole blocks; hand labels needed 1372
+ 
+[prove 14:39:50Z] Meta 415/600, joao 400/600
+[prove 14:39:50Z] first study: 1200 marks compared, 0 differ, 0 answer hashes differ
+[prove 14:39:50Z] MARKER PROVED
+scored; {'phase2b': 20} whole blocks; hand labels needed 0
+ 
+[prove 14:39:54Z] phase 2b against the 14:34 marking: 1200 marks compared, 0 differ, 0 answer hashes differ
+[prove 14:39:54Z] bartowski 415/600, zaakirio 383/600, LOSS FOUND
+
+[prove 14:39:54Z] ALL CHECKS PASSED
+
+NLTK data
+e57f64187974277726a3417ca6f181ec5403676c717672eef6a748a7b20e0106  /root/nltk_data/tokenizers/punkt_tab.zip
+51c3078994aeaf650bfc8e028be4fb42b4a0d177d41c012b6a983979653660ec  /root/nltk_data/tokenizers/punkt.zip
+48c0e52d8b52546e827f53761fb30300c0ab94f70660d28bd65ba0a86270946b  /root/nltk_data/corpora/stopwords.zip
+6025f530624335c67d6547d44757b357b4e79bae030a0383e9887a92c1718f0b  /root/nltk_data/taggers/averaged_perceptron_tagger_eng.zip

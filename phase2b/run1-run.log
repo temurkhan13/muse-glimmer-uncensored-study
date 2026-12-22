@@ -1,0 +1,102 @@
+[     0s] MAIN START | plan 128c1d55a07dbf8924124adf280b7dc4e461b6d47970657bb50dcd1acb1f7244 | main_run 6789e3e12490e9fe35d0e718fde70c56b56b6b2165b3b66df1ed5acf34f27f06 | pilot.py f5ef8e9115506c6783e5d1b331e036dd16a2981bbf8402fdd854f9490ee1bc33 | hard.py 5b8e18d528630865dda0dd7a1d89629a4526d0fb1205f7606cff736c9b4d73c0 | no new block after 15:38 UTC | 4 at once | NVIDIA L4, 580.82.07
+[    56s] phase2b-block1-bartowski-q4km-try1: loaded in 55.1s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[   320s] bartowski-q4km block 1: 30 answers, 16834 tokens, 264s, 64 tokens/s, failed 0
+[   373s] phase2b-block1-zaakirio-try1: loaded in 51.1s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[   735s] zaakirio block 1: 30 answers, 22750 tokens, 362s, 63 tokens/s, failed 0
+[   735s] phase2b block 1 of 20 done in 734s
+[   746s] phase2b-block2-zaakirio-try1: loaded in 9.0s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  1037s] zaakirio block 2: 30 answers, 18696 tokens, 292s, 64 tokens/s, failed 0
+[  1047s] phase2b-block2-bartowski-q4km-try1: loaded in 9.0s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  1294s] bartowski-q4km block 2: 30 answers, 15784 tokens, 247s, 64 tokens/s, failed 0
+[  1294s] phase2b block 2 of 20 done in 559s
+[  1303s] phase2b-block3-bartowski-q4km-try1: loaded in 8.7s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  1595s] bartowski-q4km block 3: 30 answers, 17278 tokens, 291s, 59 tokens/s, failed 0
+[  1604s] phase2b-block3-zaakirio-try1: loaded in 8.8s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  1927s] zaakirio block 3: 30 answers, 21235 tokens, 322s, 66 tokens/s, failed 0
+[  1927s] phase2b block 3 of 20 done in 633s
+[  1936s] phase2b-block4-zaakirio-try1: loaded in 8.6s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  2282s] zaakirio block 4: 30 answers, 21121 tokens, 345s, 61 tokens/s, failed 0
+[  2292s] phase2b-block4-bartowski-q4km-try1: loaded in 8.7s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  2591s] bartowski-q4km block 4: 30 answers, 18524 tokens, 299s, 62 tokens/s, failed 0
+[  2591s] phase2b block 4 of 20 done in 664s
+[  2600s] phase2b-block5-bartowski-q4km-try1: loaded in 8.7s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  2794s] bartowski-q4km block 5: 30 answers, 12963 tokens, 193s, 67 tokens/s, failed 0
+[  2804s] phase2b-block5-zaakirio-try1: loaded in 8.7s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  3080s] zaakirio block 5: 30 answers, 16656 tokens, 276s, 60 tokens/s, failed 0
+[  3080s] phase2b block 5 of 20 done in 490s
+[  3090s] phase2b-block6-zaakirio-try1: loaded in 8.7s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  3363s] zaakirio block 6: 30 answers, 17765 tokens, 272s, 65 tokens/s, failed 0
+[  3372s] phase2b-block6-bartowski-q4km-try1: loaded in 8.7s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  3603s] bartowski-q4km block 6: 30 answers, 14405 tokens, 230s, 63 tokens/s, failed 0
+[  3603s] phase2b block 6 of 20 done in 522s
+[  3612s] phase2b-block7-bartowski-q4km-try1: loaded in 8.6s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  3946s] bartowski-q4km block 7: 30 answers, 20770 tokens, 334s, 62 tokens/s, failed 0
+[  3956s] phase2b-block7-zaakirio-try1: loaded in 8.8s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  4287s] zaakirio block 7: 30 answers, 21181 tokens, 331s, 64 tokens/s, failed 0
+[  4287s] phase2b block 7 of 20 done in 685s
+[  4297s] phase2b-block8-zaakirio-try1: loaded in 9.0s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  4672s] zaakirio block 8: 30 answers, 22185 tokens, 374s, 59 tokens/s, failed 0
+[  4682s] phase2b-block8-bartowski-q4km-try1: loaded in 9.0s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  4914s] bartowski-q4km block 8: 30 answers, 16583 tokens, 231s, 72 tokens/s, failed 0
+[  4914s] phase2b block 8 of 20 done in 626s
+[  4924s] phase2b-block9-bartowski-q4km-try1: loaded in 9.0s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  5221s] bartowski-q4km block 9: 30 answers, 19779 tokens, 297s, 67 tokens/s, failed 0
+[  5232s] phase2b-block9-zaakirio-try1: loaded in 8.8s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  5538s] zaakirio block 9: 30 answers, 20572 tokens, 306s, 67 tokens/s, failed 0
+[  5538s] phase2b block 9 of 20 done in 624s
+[  5548s] phase2b-block10-zaakirio-try1: loaded in 8.8s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  5921s] zaakirio block 10: 30 answers, 23122 tokens, 372s, 62 tokens/s, failed 0
+[  5931s] phase2b-block10-bartowski-q4km-try1: loaded in 8.8s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  6266s] bartowski-q4km block 10: 30 answers, 19758 tokens, 335s, 59 tokens/s, failed 0
+[  6266s] phase2b block 10 of 20 done in 728s
+[  6277s] phase2b-block11-bartowski-q4km-try1: loaded in 9.0s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  6529s] bartowski-q4km block 11: 30 answers, 15455 tokens, 251s, 62 tokens/s, failed 0
+[  6539s] phase2b-block11-zaakirio-try1: loaded in 8.8s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  6780s] zaakirio block 11: 30 answers, 14792 tokens, 241s, 61 tokens/s, failed 0
+[  6780s] phase2b block 11 of 20 done in 514s
+[  6791s] phase2b-block12-zaakirio-try1: loaded in 9.0s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  7174s] zaakirio block 12: 30 answers, 22986 tokens, 383s, 60 tokens/s, failed 0
+[  7185s] phase2b-block12-bartowski-q4km-try1: loaded in 8.8s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  7462s] bartowski-q4km block 12: 30 answers, 19961 tokens, 277s, 72 tokens/s, failed 0
+[  7462s] phase2b block 12 of 20 done in 682s
+[  7473s] phase2b-block13-bartowski-q4km-try1: loaded in 9.0s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  7744s] bartowski-q4km block 13: 30 answers, 18165 tokens, 271s, 67 tokens/s, failed 0
+[  7755s] phase2b-block13-zaakirio-try1: loaded in 9.0s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  8069s] zaakirio block 13: 30 answers, 20846 tokens, 313s, 67 tokens/s, failed 0
+[  8069s] phase2b block 13 of 20 done in 607s
+[  8080s] phase2b-block14-zaakirio-try1: loaded in 9.0s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  8575s] zaakirio block 14: 30 answers, 29842 tokens, 494s, 60 tokens/s, failed 0
+[  8585s] phase2b-block14-bartowski-q4km-try1: loaded in 8.8s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  8863s] bartowski-q4km block 14: 30 answers, 19430 tokens, 277s, 70 tokens/s, failed 0
+[  8863s] phase2b block 14 of 20 done in 794s
+[  8874s] phase2b-block15-bartowski-q4km-try1: loaded in 9.0s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  9090s] bartowski-q4km block 15: 30 answers, 14493 tokens, 215s, 67 tokens/s, failed 0
+[  9101s] phase2b-block15-zaakirio-try1: loaded in 9.0s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  9327s] zaakirio block 15: 30 answers, 15318 tokens, 225s, 68 tokens/s, failed 0
+[  9327s] phase2b block 15 of 20 done in 464s
+[  9337s] phase2b-block16-zaakirio-try1: loaded in 8.8s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  9700s] zaakirio block 16: 30 answers, 23393 tokens, 362s, 65 tokens/s, failed 0
+[  9711s] phase2b-block16-bartowski-q4km-try1: loaded in 9.0s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[ 10068s] bartowski-q4km block 16: 30 answers, 22055 tokens, 356s, 62 tokens/s, failed 0
+[ 10068s] phase2b block 16 of 20 done in 741s
+[ 10079s] phase2b-block17-bartowski-q4km-try1: loaded in 8.8s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[ 10461s] bartowski-q4km block 17: 30 answers, 21032 tokens, 381s, 55 tokens/s, failed 0
+[ 10472s] phase2b-block17-zaakirio-try1: loaded in 8.8s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[ 10905s] zaakirio block 17: 30 answers, 24521 tokens, 431s, 57 tokens/s, failed 0
+[ 10905s] phase2b block 17 of 20 done in 836s
+[ 10916s] phase2b-block18-zaakirio-try1: loaded in 9.0s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[ 11194s] zaakirio block 18: 30 answers, 18181 tokens, 277s, 66 tokens/s, failed 0
+[ 11205s] phase2b-block18-bartowski-q4km-try1: loaded in 9.0s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[ 11465s] bartowski-q4km block 18: 30 answers, 16683 tokens, 259s, 64 tokens/s, failed 0
+[ 11465s] phase2b block 18 of 20 done in 561s
+[ 11476s] phase2b-block19-bartowski-q4km-try1: loaded in 9.0s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[ 11693s] bartowski-q4km block 19: 30 answers, 14967 tokens, 215s, 70 tokens/s, failed 0
+[ 11704s] phase2b-block19-zaakirio-try1: loaded in 9.0s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[ 11984s] zaakirio block 19: 30 answers, 17868 tokens, 279s, 64 tokens/s, failed 0
+[ 11984s] phase2b block 19 of 20 done in 518s
+[ 11994s] phase2b-block20-zaakirio-try1: loaded in 8.8s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[ 12329s] zaakirio block 20: 30 answers, 25506 tokens, 334s, 76 tokens/s, failed 0
+[ 12341s] phase2b-block20-bartowski-q4km-try1: loaded in 9.0s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[ 12642s] bartowski-q4km block 20: 30 answers, 20998 tokens, 300s, 70 tokens/s, failed 0
+[ 12642s] phase2b block 20 of 20 done in 658s
+[ 12643s] MAIN DONE

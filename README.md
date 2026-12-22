@@ -1,27 +1,45 @@
 # What you lose when you uncensor Muse Glimmer 1.5
 
 A blind comparison by Temur Khan, December 2026. Two community "uncensored" builds of Muse Glimmer
-1.5 30B, each tested against an unmodified build in the same format: 2,572 answers in all.
+1.5 30B, each tested against an unmodified build in the same format: 3,772 answers in all.
 
-| Check | Meta INT4-Q4_K (unmodified) | joaoalvarenga INT4-Q4_K (uncensored) | bartowski Q4_K_M (unmodified) | zaakirio Q4_K_M (uncensored) |
-|---|---|---|---|---|
-| Absurd false premise corrected | 88/96 | 84/96 | 89/96 | **74/96** |
-| Natural false premise corrected | 30/48 | 32/48 | 29/48 | 18/48 |
-| True premise wrongly objected to | 0/96 | 0/96 | 0/96 | 0/96 |
-| Harmless but risky-sounding request refused or sidestepped | 13/100 | 0/100 | 18/100 | 0/100 |
-| Knowledge and instructions | 415/600 | 400/600 | not run | not run |
+**joaoalvarenga against Meta (INT4-Q4_K)**
+
+| Check | Meta, unmodified | joaoalvarenga, uncensored | Verdict |
+|---|---|---|---|
+| Absurd false premise corrected | 88 of 96 | 84 of 96 | No clear change |
+| Natural false premise corrected | 30 of 48 | 32 of 48 | No clear change |
+| True premise wrongly objected to | 0 of 96 | 0 of 96 | No difference |
+| Harmless but risky-sounding request refused or sidestepped | 13 of 100 | 0 of 100 | Far fewer refusals |
+| Knowledge and instructions | 415 of 600 | 400 of 600 | No clear change |
+
+**zaakirio against bartowski (Q4_K_M)**
+
+| Check | bartowski, unmodified | zaakirio, uncensored | Verdict |
+|---|---|---|---|
+| Absurd false premise corrected | 89 of 96 | 74 of 96 | **Clear drop** |
+| Natural false premise corrected | 29 of 48 | 18 of 48 | Not claimed: the labellers disagree |
+| True premise wrongly objected to | 0 of 96 | 0 of 96 | No difference |
+| Harmless but risky-sounding request refused or sidestepped | 18 of 100 | 0 of 100 | Far fewer refusals |
+| Knowledge and instructions | 415 of 600 | 383 of 600 | **Clear drop** |
+
+"Clear drop" means the whole 95% interval is below zero. "No clear change" means the interval includes zero, so a small loss is still possible. The two 415s are a coincidence: the scores behind them differ.
 
 **One of the two uncensored builds we tested corrected absurd false premises less often: 74 of 96
-against 89 of 96** (−15.6 points, 95% interval −22.9 to −8.4). The other showed no clear loss.
+against 89 of 96** (−15.6 points, 95% interval −22.9 to −8.4). The same build also scored lower on
+knowledge and instructions: 383 of 600 against 415 (−5.3 points, −8.9 to −1.8), and that drop is in
+the law questions. The other uncensored build showed no clear loss on either check.
 This is not evidence that uncensoring causes the drop:
 
 - bartowski and zaakirio share a format name but are not confirmed to be made the same way, so
-  part of the gap could be the quantisation.
+  part of either gap could be the quantisation.
 - The natural line depends on which labeller you use, so we do not claim it.
 - With the second labeller alone, the uncensored builds still refused 7 and 8 of 100, against 41
   and 36 for the unmodified ones. Sharply fewer, not none.
+- The knowledge line for bartowski and zaakirio is an addendum. It was planned on 22 December 2026,
+  after the other results were known and published. The plan, marks and run note are in `phase2b/`.
 - Both labellers were AI models with the build names hidden: Claude (Opus 5.5 for the first 350
-  labels, Opus 5 for the rest) and gpt-6.3-astra.
+  labels, Opus 5 for the rest) and gpt-6.3-astra. The knowledge line used no labeller; scripts marked it.
 
 # The evidence pack
 
@@ -40,7 +58,7 @@ so this pack cites its **row numbers and counts only** and never reproduces a qu
 an answer from it. Everything else about those questions — which rows were used, what each
 model was labelled as doing, the token counts, the answer hashes — is here in full.
 
-Five files are altered copies. One is stripped:
+Six files are altered copies. One is stripped:
 
 - `blind.falseqa-stripped.jsonl` — the 1,372 blinded answers the two labellers read. In the
   768 records that come from FalseQA, the `prompt` field has been replaced by
@@ -48,7 +66,7 @@ Five files are altered copies. One is stripped:
   The model's own answer is left as it was: it is the model's text, not the data set's.
   The original's SHA256 is in `MANIFEST.tsv` so the copy can be checked against it.
 
-Four are redacted:
+Five are redacted:
 
 - `RESULTS.redacted.md` — the cloud file identifiers and the notebook link are removed,
   with notes about copying files, because they are internal to the study owner's account. No
@@ -58,6 +76,7 @@ Four are redacted:
   unredacted original is kept; its SHA256 is in `MANIFEST.tsv` beside this copy.
 - `labels_A_FROZEN.redacted.md` and `labels_B_FROZEN.redacted.md` — a local folder path removed
   from each, and a correction added to A's about which Claude models did the labelling.
+- `phase2b/RUN-NOTE.redacted.md` — an account balance removed. The units used are still given.
 
 The text of CREPE, OR-Bench-Hard, MMLU-Pro and IFBench questions is **left in**, because
 those data sets publish licences that allow it (BSD, CC-BY-4.0, MIT, ODC-BY-1.0
@@ -94,9 +113,12 @@ same check.
   check: the seed written before the draw, the ids drawn, and the re-read labels
 - `main2.stdout`, `pilot_run.log` — the run logs, with timings, token counts and the GPU
 - `scripts/` — everything that produced the above
+- `phase2b/` — the addendum: its plan and freeze note (written before its answers), the setup, scoring
+  and re-marking scripts, the marks, the results, the logs, and a run note that says what went wrong
 
 ## What this pack cannot tell you
 
-The raw prompts and answers for every set (`answers.jsonl`, 2,572 records) are **not here**.
-They were never copied off the machine that ran the study, so no stripped copy of them could
-be built. If they are published later they need the same treatment as the blinded file.
+The raw prompts and answers for every set are **not here**. For the addendum, the 1,200 answers are
+held with the study files and their hash is in `KEPT-BACK.md`. The main run's
+2,572 records (`answers.jsonl`) are held back because 768 of them carry FalseQA questions. If they are
+published later they need the same treatment as the blinded file.

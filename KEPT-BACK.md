@@ -48,3 +48,18 @@ They are kept back on the same terms: **available on request.** Two honest point
 What the logs would add is load times, memory use per build and per-request timings. The
 same timings in summary form are already in `main2.stdout`, which is published here, and
 the run log records all 60 blocks completing with 0 failures.
+
+## Addendum files (22 December 2026)
+
+Kept back because they are raw or failed output, or notes for the operator. **Available on request.**
+
+| File | SHA256 | Why |
+|---|---|---|
+| run1-answers.jsonl (1,200 raw answers with their questions) | cb8bc020d83a61d92626ed0da7283a3b6ae4f26fd02ece72721348f2238427f2 | raw run file; the hash of every answer is in `phase2b/rescored-scores.jsonl` |
+| run1-scores.jsonl (the failed first marking) | 0d09e4470f1b32b9dc5e9f031e64caadb1391c89268d21d7d49c71cf6eb6aa90 | not valid: every IFBench mark is a missing-package error |
+| run1-phase2b.stdout (the full console log) | 83d730c9c81a67db5a91b66216c9aa2b8554beaa93cf6a3b9115316ef00fcd15 | `phase2b/run1-run.log` carries the timings |
+| answers.jsonl (the main run's raw answers, 2,572) | 87ccdcba1f49af96a03f17addbd8e947f61b7da0b4f8016435dfd229b96493e5 | 768 of them carry FalseQA questions |
+| RUN-SHEET.md (the operator's click list) | 56850eeba39881ee0a6b4aaa3e4407be8b46d5e4b2e6fab0f5a0b0721af73788 | operating notes only |
+
+The addendum also wrote one server log per build per block, 40 in all. Like the first 60, nobody
+here has read them and their hashes are not listed.

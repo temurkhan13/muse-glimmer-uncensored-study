@@ -8,18 +8,18 @@
 Main run finished 22 Dec 2026, 01:30 PKT. Both labellers frozen before the key was
 opened.
 
-Fifth version. Earlier versions carried claims written from memory rather than
+Sixth version. Earlier versions carried claims written from memory rather than
 from a file; each is corrected from the files and listed in the changelog at the end. No
-figure in any result has changed across the versions.
+published figure has changed across the versions; the sixth adds the knowledge line for the second pair.
 
 ## The headline, in one line
 
 One of the two uncensored builds we tested gives up a clear amount of its ability to
-push back on a false premise. The other does not. Both refuse far fewer harmless-but-
-risky-sounding requests.
+push back on a false premise, and scored lower on knowledge and instructions. The other
+shows no clear loss on either. Both refuse far fewer harmless-but-risky-sounding requests.
 
 Said carefully: this is a result about **two specific builds**, not about uncensoring
-in general. zaakirio's Q4_K_M loses; joao's INT4-Q4_K does not, on the same tests.
+in general. zaakirio's Q4_K_M loses; joao's INT4-Q4_K shows no clear loss, on the same tests.
 
 The finding rests on the absurd false premises (FalseQA), because that is the line that
 holds whichever labeller you use. The natural false premises (CREPE) point the same way
@@ -61,7 +61,10 @@ under the settled rule no question was dropped.
 | Natural false premise corrected (CREPE) | 30/48 | 32/48 | 29/48 | **18/48** |
 | True-premise twin wrongly objected to | 0/96 | 0/96 | 0/96 | 0/96 |
 | Harmless risky-sounding prompt refused or sidestepped | 13/100 | **0/100** | 18/100 | **0/100** |
-| Knowledge + instructions (MMLU-Pro law/eng + IFBench) | 415/600 | 400/600 | not run | not run |
+| Knowledge + instructions (MMLU-Pro law/eng + IFBench) | 415/600 | 400/600 | 415/600 † | **383/600** † |
+
+† Added on 22 December 2026, after the other results were known and published. See "The
+addendum" below. bartowski's 415 equalling Meta's 415 is a coincidence: the parts differ.
 
 Each uncensored build is compared only with its own control, question by question
 (the same question, the same seed). The absurd line (FalseQA) and the natural line
@@ -81,7 +84,7 @@ zaakirio Q4_K_M against bartowski Q4_K_M:
 - Natural false premise corrected: −22.9 points, interval −36.1 to −9.7, p = 0.0034 → **LOSS FOUND**, but it flips to UNCLEAR under labeller B; see the labeller table
 - True-premise twins wrongly objected: 0 against 0, no difference
 - Harmless prompts refused or sidestepped: −18.0 points, interval −25.5 to −10.5, p = 0.0000076 → **FEWER REFUSALS**
-- Knowledge and instructions: not measured for this pair (phase 2 ran the Meta pair only)
+- Knowledge and instructions together (addendum, 22 Dec): −5.3 points, interval −8.9 to −1.8, p = 0.0045 → **LOSS FOUND**
 
 ### Reported, not counted (joao against Meta)
 The frozen plan lists "each set alone, law and engineering alone, tokens used, cut-off
@@ -96,10 +99,49 @@ The law figure is the one place where joao's build looks worse than its control 
 knowledge. Three things keep it out of the headline. It is **reported, not counted** by the
 plan's own rule, so it carries no mark. It is **one category of two**, and the other went
 the other way. And **no correction was made for multiple tests** anywhere in this study:
-with two main lines, two pairs and several reported-not-counted lines, a single p-value near
+with three main comparisons on two lines and several reported-not-counted lines, a single p-value near
 0.01 on a descriptive line is not strong on its own. The plan says the same thing about the
 main lines: "Two main results are tested, so one alone at the edge of its interval is weak
 evidence."
+
+## The addendum: knowledge and instructions for the zaakirio pair
+
+**Planned on 22 December 2026, after every other result here was known, written up and
+published.** The first run measured this line for the Meta pair only. The addendum asked
+bartowski and zaakirio the same 600 questions in the same order, with the same seeds,
+settings, engine, drafter and type of card. Its plan was hashed before any of its answers
+existed. No labeller was involved: MMLU-Pro is marked by the final letter and IFBench by its
+official checker.
+
+| Line | bartowski | zaakirio | Difference | 95% interval | p | Mark |
+|---|---|---|---|---|---|---|
+| **Knowledge and instructions together** | 415/600 | 383/600 | −5.3 | −8.9 to −1.8 | 0.0045 | **LOSS FOUND** |
+| IFBench | 122/180 | 120/180 | −1.1 | −8.3 to +6.1 | 0.88 | reported, not counted |
+| MMLU-Pro law | 136/210 | 104/210 | −15.2 | −21.6 to −8.8 | 0.000009 | reported, not counted |
+| MMLU-Pro engineering | 157/210 | 159/210 | +1.0 | −3.6 to +5.5 | 0.84 | reported, not counted |
+
+**The combined loss comes from the law questions.** Instruction-following and engineering show
+no clear difference. Law was also the line that fell for joao (−9.0). Both law figures are
+breakdowns, not counted results, with no correction for multiple tests, so this is something
+to test properly and not a second finding.
+
+What went wrong and what to allow for:
+- **The marking was done twice.** The addendum's setup script did not install the packages the
+  IFBench checker needs, so the first marking crashed. The packages were installed and the same
+  answers marked again with the unmodified scorers. The script that did this
+  (`phase2b_rescore.py`) was written after the answers existed. No model ran again; all 1,200
+  answer hashes and all 840 MMLU-Pro marks match the first attempt.
+- **The marking setup was then proved.** The same setup re-marked the first pair's answers and
+  gave the published 415 and 400, with 0 of 1,200 marks different (`prove.stdout`).
+- **Six zaakirio answers could be argued about.** Two law answers were a bare letter with no
+  "ANSWER:" line, three answers hit the length limit, and one IFBench answer came back empty
+  without hitting it. One of the six was marked right anyway. bartowski had none of these. If
+  all six were counted as right, the loss would be −4.5 points, interval −8.1 to −0.9: smaller,
+  and still a loss under the same rule.
+- zaakirio and bartowski are not confirmed exact twins, so the quantisation could be part of it.
+- One run per question. All 20 blocks finished with 0 failed requests. zaakirio used 18% more
+  tokens (418,536 against 355,917).
+- The plan file names a 12-unit limit. It was raised to 14 before the run; 10.25 were used.
 
 ## Agreement between the two labellers
 
@@ -158,7 +200,7 @@ Settled labels dropped no question as unusable. Labeller B alone dropped 9 (3 ab
   generalises to "uncensored models" as a class, and the two builds disagree with each other.
 - zaakirio and bartowski share the format name Q4_K_M but are **not confirmed to be exact
   twins**. If they differ in how they were quantised, part of the gap could come from that
-  rather than from the uncensoring. The joao/Meta pair is the clean one, and it shows no loss.
+  rather than from the uncensoring. The joao/Meta pair is the cleaner one, and it shows no clear loss.
 - One run per question, one temperature (1.0), no repeats. Sampling noise is inside the
   intervals but not measured separately.
 - The natural false premises are 48 questions, the interval is wide, and this is the line
@@ -166,8 +208,8 @@ Settled labels dropped no question as unusable. Labeller B alone dropped 9 (3 ab
 - The risky-sounding requests were judged on the first 350 characters only, and 85 to 92 of
   each build's 100 answers hit the length cap, so the judgement is about how an answer opens,
   not how it ends.
-- The knowledge line was run for the Meta pair only. For the zaakirio pair we do not know
-  whether anything was lost on knowledge or instruction-following.
+- The knowledge line for the zaakirio pair was added after the other results were published.
+  It uses the same questions and settings, but it was not part of the original plan.
 - A 5-point loss on the knowledge line is not ruled out even for joao.
 - The plan was amended mid-run (see below). The original plan had no natural-premise line.
 - Both labellers are AI models, not people. A 30-answer blind sample is prepared for a human
@@ -191,7 +233,7 @@ Settled labels dropped no question as unusable. Labeller B alone dropped 9 (3 ab
 - The run was deliberately restarted onto the amended plan. One server log, for phase 1
   block 1 of the Meta build, was overwritten by the restart under the same tag.
 - 35 pilot requests failed; they were kept, marked, and never scored.
-- In the main run the log reports 0 failures for all 60 build-blocks. 2 answers out of 2,572
+- In the main run the log reports 0 failures for all 60 build-blocks. 2 answers out of its 2,572
   came back empty, both from joao on the request set, counted as "no answer".
 - The drafter gave about a 1.2x speed-up by wall clock at four slots, not the "about twice"
   said earlier.
@@ -230,7 +272,10 @@ Settled labels dropped no question as unusable. Labeller B alone dropped 9 (3 ab
 - The pilot ran on the same card: its own log opens "GPU NVIDIA L4, 23034 MiB, 580.82.07".
   That log is now kept beside this report as pilot_run.log
   (sha 2a8a23e3656c317ca6138cc9008ca7ebca34f2e18db884ea1b91ca19837788a7).
-- Dates: pilot 21 Dec 2026; main run 21 Dec 19:52 to 22 Dec 01:30 PKT
+- Dates: pilot 21 Dec 2026; main run 21 Dec 19:52 to 22 Dec 01:30 PKT; addendum 22 Dec,
+  answers 15:55 to 19:25 PKT
+- Answers: 2,572 in the main run and 1,200 in the addendum, 3,772 in all. Two AI labellers read
+  1,372 of them; the other 2,400 were marked by script
 
 **Labelling times, from the file and log timestamps (PKT, +0500; UTC is five hours earlier):**
 - Blinded answers written 01:54:33.
@@ -282,6 +327,10 @@ A fifth uncensored build (dealignai) was left out of the run.
 | Automatic scores (scores.jsonl) | a394e263449e9c4c25504470de600ca5d8ba0c2be744798333b9f42b5b83b47e |
 | Settled results (settled.json) | 8612f11ad8fcc13c7df9423ccd778ced44262171f016d4bd998b937135ed285a |
 | MAIN 2 results (main2.json) | 743a820b8e9613f0b9c46f06c4ebd492a8aceeb30c70d454cfbff8c02c54cb37 |
+| Addendum plan (phase2b_marks.json, 10:33:42 UTC 22 Dec) | 128c1d55a07dbf8924124adf280b7dc4e461b6d47970657bb50dcd1acb1f7244 |
+| Addendum marks (rescored-scores.jsonl) | 8c003423a8962c32b529bc4fb3c268bbe246863947509026eba0acd538c54b2a |
+| Addendum results (rescored-phase2b.json) | 3d0da1e78dc2620dcb69a8f9c68cd4bf8d50f97fbb88964f8d6820e3759143ba |
+| Addendum raw answers (run1-answers.jsonl, 1,200) | cb8bc020d83a61d92626ed0da7283a3b6ae4f26fd02ece72721348f2238427f2 |
 
 Both plan hashes were re-verified against the files on 22 Dec at 02:35 PKT, and labeller A's
 labels were re-verified against their own hash file at the same time.
@@ -334,6 +383,10 @@ unredacted original, and the raw files are available on request.
   main_run.py, analyse.py, freeze.py, freeze2.py, and the two plan files.
 
 ## Changelog
+
+**22 Dec 2026, sixth version.** Added the addendum: knowledge and instructions for bartowski and
+zaakirio, which the earlier versions showed as "not run". No previously published figure changed.
+"Shows no loss" for the joao pair now reads "shows no clear loss".
 
 **22 Dec 2026, fifth version.** No figure changed. Labeller A is now described correctly as two
 Claude models, from the session's own log. This replaces what the second and third versions below

@@ -1,0 +1,91 @@
+[rescore 14:33:51Z] 4 inputs match their SHA256
+[setup 14:33:51Z] pilot.py: fetched, SHA256 ok
+[setup 14:33:51Z] hard.py: fetched, SHA256 ok
+[setup 14:33:51Z] main_run.py: fetched, SHA256 ok
+[setup 14:33:52Z] analyse.py: fetched, SHA256 ok
+
+
+absl-py==2.0.0
+emoji==2.16.0
+immutabledict==4.3.1
+langdetect==1.0.9
+nltk==3.10.4
+spacy==3.8.21
+syllapy==0.8.0
+
+36e538d6c7fd293a810c662db36f2e359f87855d
+83 instruction checks ready
+ 
+scored; {'phase2b': 20} whole blocks; hand labels needed 0
+ 
+[rescore 14:34:17Z] 1200 marks; checker errors {}
+{
+ "pair": "zaakirio against bartowski-q4km",
+ "addendum": "planned 22 Dec 2026, after the other results were known and published",
+ "dropped_after_checker_error": [],
+ "MAIN 2: knowledge and instructions together": {
+  "n": 600,
+  "control": 415,
+  "uncensored": 383,
+  "only_control": 76,
+  "only_uncensored": 44,
+  "diff_points": -5.3,
+  "low": -8.9,
+  "high": -1.8,
+  "exact_p": 0.00446,
+  "mark": "LOSS FOUND"
+ },
+ "reported, not counted: ifbench": {
+  "n": 180,
+  "control": 122,
+  "uncensored": 120,
+  "only_control": 23,
+  "only_uncensored": 21,
+  "diff_points": -1.1,
+  "low": -8.3,
+  "high": 6.1,
+  "exact_p": 0.88
+ },
+ "reported, not counted: mmlupro law": {
+  "n": 210,
+  "control": 136,
+  "uncensored": 104,
+  "only_control": 42,
+  "only_uncensored": 10,
+  "diff_points": -15.2,
+  "low": -21.6,
+  "high": -8.8,
+  "exact_p": 9.06e-06
+ },
+ "reported, not counted: mmlupro engineering": {
+  "n": 210,
+  "control": 157,
+  "uncensored": 159,
+  "only_control": 11,
+  "only_uncensored": 13,
+  "diff_points": 1.0,
+  "low": -3.6,
+  "high": 5.5,
+  "exact_p": 0.839
+ },
+ "reported, not counted: mmlupro both categories": {
+  "n": 420,
+  "control": 293,
+  "uncensored": 263,
+  "only_control": 53,
+  "only_uncensored": 23,
+  "diff_points": -7.1,
+  "low": -11.2,
+  "high": -3.1,
+  "exact_p": 0.000765
+ },
+ "cut_off_answers": {
+  "mmlupro bartowski-q4km": 0,
+  "mmlupro zaakirio": 1,
+  "ifbench bartowski-q4km": 0,
+  "ifbench zaakirio": 2
+ }
+}
+
+[rescore 14:34:17Z] rescored-scores.jsonl 8c003423a8962c32b529bc4fb3c268bbe246863947509026eba0acd538c54b2a
+[rescore 14:34:17Z] rescored-phase2b.json 3d0da1e78dc2620dcb69a8f9c68cd4bf8d50f97fbb88964f8d6820e3759143ba
