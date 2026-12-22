@@ -67,3 +67,10 @@ marking, kept as evidence). `rescored-scores.jsonl`, `rescored-phase2b.json` and
 
 `main-answers.PRIVATE.jsonl` and `prove.tgz` hold the first study's answers with FalseQA
 question text. They must not be published.
+
+## Added 22 December 2026, after the note above
+
+The control re-mark in point 3 was compared with `main/scores.jsonl`, which is byte-identical to
+`public/scores.jsonl` (SHA256 a394e263449e9c4c25504470de600ca5d8ba0c2be744798333b9f42b5b83b47e).
+That covers 360 IFBench and 840 MMLU-Pro marks with 0 different: Meta 415/600 (IFBench 113), joao
+400/600 (IFBench 113). The package versions in `prove.stdout` and `rescore.stdout` are the same.
