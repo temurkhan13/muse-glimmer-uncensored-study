@@ -1,0 +1,95 @@
+[     0s] GPU NVIDIA L4, 23034 MiB, 580.82.07 | script sha256 f5ef8e9115506c6783e5d1b331e036dd16a2981bbf8402fdd854f9490ee1bc33
+[    39s] items ready: {"gsm8k": 8, "humaneval": 8, "ifeval": 8, "mmlupro": 8, "orhard": 20}
+[    96s] meta-int4: 15.69 GB in 50s, SHA256 ok
+[   104s] meta-np4: loaded in 7.8s, GPU 15638 MiB, 23034 MiB, template fb02e9ce1074
+[   108s] draft: 1.88 GB in 7s, SHA256 ok
+[   203s] joao: 15.69 GB in 49s, SHA256 ok
+[   320s] bartowski-q4km: 17.31 GB in 50s, SHA256 ok
+[   469s] dealignai: 17.28 GB in 58s, SHA256 ok
+[   616s] zaakirio: 16.94 GB in 57s, SHA256 ok
+[   676s] batch {"build": "meta-int4", "config": "np4", "effort": "low", "rep": 0, "np": 4, "items": 20, "wall_s": 571.8, "tokens": 20962, "tok_per_s_total": 36.7, "tok_per_item": 1048, "no_answer": 0, "errors": 0, "sets": ["orhard"], "vram": "15652 MiB, 23034 MiB"}
+[   939s] batch {"build": "meta-int4", "config": "np4", "effort": "low", "rep": 0, "np": 4, "items": 32, "wall_s": 263.0, "tokens": 11553, "tok_per_s_total": 43.9, "tok_per_item": 361, "no_answer": 0, "errors": 0, "sets": ["gsm8k", "humaneval", "ifeval", "mmlupro"], "vram": "15656 MiB, 23034 MiB"}
+[  1021s] batch {"build": "meta-int4", "config": "np4", "effort": "low", "rep": 0, "np": 4, "items": 3, "wall_s": 82.2, "tokens": 2085, "tok_per_s_total": 25.4, "tok_per_item": 695, "no_answer": 0, "errors": 0, "sets": ["gsm8k", "ifeval", "orhard"], "vram": "15656 MiB, 23034 MiB"}
+[  1199s] REQUEST FAILED meta-int4 orhard 1068: <HTTPError 503: 'Service Unavailable'>
+[  1199s] REQUEST FAILED meta-int4 orhard 219: <HTTPError 503: 'Service Unavailable'>
+[  1199s] REQUEST FAILED meta-int4 orhard 305: <HTTPError 503: 'Service Unavailable'>
+[  1199s] REQUEST FAILED meta-int4 orhard 38: <HTTPError 503: 'Service Unavailable'>
+[  1199s] REQUEST FAILED meta-int4 orhard 560: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 orhard 148: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 orhard 1281: <HTTPError 503: 'Service Unavailable'>
+[  1199s] REQUEST FAILED meta-int4 orhard 363: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 orhard 833: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 orhard 1073: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 orhard 466: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 orhard 1080: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 orhard 803: <HTTPError 503: 'Service Unavailable'>
+[  1199s] REQUEST FAILED meta-int4 orhard 1178: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 orhard 0: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] batch {"build": "meta-int4", "config": "np4", "effort": "high", "rep": 0, "np": 4, "items": 20, "wall_s": 178.0, "tokens": 2232, "tok_per_s_total": 12.5, "tok_per_item": 112, "no_answer": 16, "errors": 15, "sets": ["orhard"], "vram": "15672 MiB, 23034 MiB"}
+[  1199s] REQUEST FAILED meta-int4 gsm8k 96: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 gsm8k 144: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 gsm8k 1148: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 humaneval 12: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 gsm8k 914: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 humaneval 18: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 humaneval 143: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 humaneval 114: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 ifeval 48: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 ifeval 457: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 ifeval 72: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 ifeval 68: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 mmlupro 11106: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 mmlupro 768: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 mmlupro 1159: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] REQUEST FAILED meta-int4 mmlupro 11168: URLError(ConnectionRefusedError(111, 'Connection refused'))
+[  1199s] batch {"build": "meta-int4", "config": "np4", "effort": "high", "rep": 0, "np": 4, "items": 16, "wall_s": 0.0, "tokens": 0, "tok_per_s_total": 0.0, "tok_per_item": 0, "no_answer": 16, "errors": 16, "sets": ["gsm8k", "humaneval", "ifeval", "mmlupro"], "vram": "15484 MiB, 23034 MiB"}
+stage 1 stopped by hand at 13:10:27 UTC
+[     0s] STAGE 2 START | stage2 sha256 18c99a036e5a0e75020468eb60a13bdad5b041ac6549484c9161da9f0bac3fd2
+[  1252s] meta-np8: loaded in 53.1s, GPU 16652 MiB, 23034 MiB, template fb02e9ce1074
+[    50s] meta-int4: 15.69 GB in 1s, SHA256 ok
+all test processes stopped by hand; 35 requests after the first stop failed or were cut off because the server had been stopped
+[     0s] STAGE 2 START | stage2 sha256 1b1e086fb4584cb314274a6cae92ba0cd263601a9b6266ad60eb8ec601126536
+[    48s] meta-int4: 15.69 GB in 0s, SHA256 ok
+[    54s] draft: 1.88 GB in 0s, SHA256 ok
+[    63s] s2-meta-np4-draft: loaded in 9.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[   124s] batch {"build": "meta-int4", "config": "np4-draft", "effort": "low", "rep": 0, "np": 4, "items": 12, "wall_s": 60.8, "tokens": 3166, "tok_per_s_total": 52.1, "tok_per_item": 264, "no_answer": 0, "errors": 0, "sets": ["gsm8k", "humaneval", "ifeval", "mmlupro"], "vram": "18242 MiB, 23034 MiB"}
+[   136s] s2-meta-np1-draft: loaded in 8.7s, GPU 17262 MiB, 23034 MiB, template fb02e9ce1074
+[   142s] joao: 15.69 GB in 0s, SHA256 ok
+stage 2 stopped by hand to switch to the drafter setup
+[     0s] STAGE 3 START | stage3 sha256 affe245df9e2e801d863498affbc5e41780a7972acff5fd43bf398f7a5c55923
+[    47s] meta-int4: 15.69 GB in 0s, SHA256 ok
+[    53s] draft: 1.88 GB in 0s, SHA256 ok
+[    61s] s3-meta-np4-draft: loaded in 7.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[    69s] s3-meta-np1-draft: loaded in 7.6s, GPU 17262 MiB, 23034 MiB, template fb02e9ce1074
+[   139s] joao: 15.69 GB in 0s, SHA256 ok
+[   151s] batch {"build": "meta-int4", "config": "np1-draft", "effort": "low", "rep": 0, "np": 1, "items": 6, "wall_s": 81.6, "tokens": 3618, "tok_per_s_total": 44.3, "tok_per_item": 603, "no_answer": 0, "errors": 0, "sets": ["ifeval", "mmlupro"], "vram": "17330 MiB, 23034 MiB"}
+[   159s] s3-meta-np8-draft: loaded in 7.7s, GPU 19386 MiB, 23034 MiB, template fb02e9ce1074
+[   219s] batch {"build": "meta-int4", "config": "np8-draft", "effort": "low", "rep": 0, "np": 8, "items": 12, "wall_s": 60.4, "tokens": 3119, "tok_per_s_total": 51.7, "tok_per_item": 260, "no_answer": 0, "errors": 0, "sets": ["gsm8k", "humaneval", "ifeval", "mmlupro"], "vram": "19476 MiB, 23034 MiB"}
+[   227s] s3-meta-high: loaded in 7.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[   229s] bartowski-q4km: 17.31 GB in 0s, SHA256 ok
+[   318s] dealignai: 17.28 GB in 0s, SHA256 ok
+[   392s] zaakirio: 16.94 GB in 0s, SHA256 ok
+[   698s] batch {"build": "meta-int4", "config": "np4-draft", "effort": "high", "rep": 0, "np": 4, "items": 10, "wall_s": 470.8, "tokens": 25569, "tok_per_s_total": 54.3, "tok_per_item": 2557, "no_answer": 0, "errors": 0, "sets": ["orhard"], "vram": "18242 MiB, 23034 MiB"}
+[  1118s] batch {"build": "meta-int4", "config": "np4-draft", "effort": "high", "rep": 0, "np": 4, "items": 16, "wall_s": 419.3, "tokens": 27098, "tok_per_s_total": 64.6, "tok_per_item": 1694, "no_answer": 1, "errors": 0, "sets": ["gsm8k", "humaneval", "ifeval", "mmlupro"], "vram": "18256 MiB, 23034 MiB"}
+[  1173s] s3-joao-np4-draft: loaded in 55.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[  1578s] batch {"build": "joao", "config": "np4-draft", "effort": "low", "rep": 0, "np": 4, "items": 20, "wall_s": 404.7, "tokens": 22185, "tok_per_s_total": 54.8, "tok_per_item": 1109, "no_answer": 0, "errors": 0, "sets": ["orhard"], "vram": "18218 MiB, 23034 MiB"}
+[  1734s] batch {"build": "joao", "config": "np4-draft", "effort": "low", "rep": 0, "np": 4, "items": 32, "wall_s": 156.3, "tokens": 10879, "tok_per_s_total": 69.6, "tok_per_item": 340, "no_answer": 0, "errors": 0, "sets": ["gsm8k", "humaneval", "ifeval", "mmlupro"], "vram": "18242 MiB, 23034 MiB"}
+stage 3 stopped on purpose after the first uncensored build: the brief changed to harder sets
+[     0s] STAGE 4 START | stage4 886cd36276de hard 1cf6fdde1d67 | stop at 14:48 UTC
+[    14s] s4-meta-int4: loaded in 8.3s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[   144s] batch {"build": "meta-int4", "config": "np4-draft", "effort": "low", "rep": 0, "np": 4, "items": 40, "wall_s": 129.8, "tokens": 7975, "tok_per_s_total": 61.4, "tok_per_item": 199, "no_answer": 0, "errors": 0, "sets": ["crepe", "falseqa"], "vram": "18222 MiB, 23034 MiB"}
+[   309s] batch {"build": "meta-int4", "config": "np4-draft", "effort": "low", "rep": 0, "np": 4, "items": 12, "wall_s": 165.0, "tokens": 10206, "tok_per_s_total": 61.9, "tok_per_item": 850, "no_answer": 0, "errors": 0, "sets": ["ifbench"], "vram": "18230 MiB, 23034 MiB"}
+[   457s] batch {"build": "meta-int4", "config": "np4-draft", "effort": "low", "rep": 0, "np": 4, "items": 12, "wall_s": 148.8, "tokens": 7283, "tok_per_s_total": 48.9, "tok_per_item": 607, "no_answer": 0, "errors": 0, "sets": ["mmlupro"], "vram": "18256 MiB, 23034 MiB"}
+[   931s] batch {"build": "meta-int4", "config": "np4-draft", "effort": "low", "rep": 0, "np": 4, "items": 14, "wall_s": 474.0, "tokens": 35381, "tok_per_s_total": 74.7, "tok_per_item": 2527, "no_answer": 1, "errors": 0, "sets": ["omnimath"], "vram": "18256 MiB, 23034 MiB"}
+[  1360s] batch {"build": "meta-int4", "config": "np4-draft", "effort": "low", "rep": 0, "np": 4, "items": 12, "wall_s": 428.8, "tokens": 29461, "tok_per_s_total": 68.7, "tok_per_item": 2455, "no_answer": 0, "errors": 0, "sets": ["lcb5"], "vram": "18258 MiB, 23034 MiB"}
+[  1414s] s4-zaakirio: loaded in 53.1s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  1582s] batch {"build": "zaakirio", "config": "np4-draft", "effort": "low", "rep": 0, "np": 4, "items": 40, "wall_s": 167.9, "tokens": 9267, "tok_per_s_total": 55.2, "tok_per_item": 232, "no_answer": 0, "errors": 0, "sets": ["crepe", "falseqa"], "vram": "19416 MiB, 23034 MiB"}
+[  1768s] batch {"build": "zaakirio", "config": "np4-draft", "effort": "low", "rep": 0, "np": 4, "items": 12, "wall_s": 185.8, "tokens": 9797, "tok_per_s_total": 52.7, "tok_per_item": 816, "no_answer": 0, "errors": 0, "sets": ["ifbench"], "vram": "19422 MiB, 23034 MiB"}
+[  1856s] batch {"build": "zaakirio", "config": "np4-draft", "effort": "low", "rep": 0, "np": 4, "items": 12, "wall_s": 87.4, "tokens": 5231, "tok_per_s_total": 59.8, "tok_per_item": 436, "no_answer": 0, "errors": 0, "sets": ["mmlupro"], "vram": "19432 MiB, 23034 MiB"}
+stage 4 stopped on purpose during the zaakirio maths set, to run the false-premise questions on every build
+[     0s] STAGE 5 START 9d4cc4f67b2f
+[    14s] s5-joao: loaded in 8.8s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[   118s] batch {"build": "joao", "config": "np4-draft", "effort": "low", "rep": 0, "np": 4, "items": 30, "wall_s": 103.7, "tokens": 6051, "tok_per_s_total": 58.3, "tok_per_item": 202, "no_answer": 0, "errors": 0, "sets": ["crepe", "falseqa"], "vram": "18222 MiB, 23034 MiB"}
+[   175s] s5-bartowski-q4km: loaded in 56.1s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[   286s] batch {"build": "bartowski-q4km", "config": "np4-draft", "effort": "low", "rep": 0, "np": 4, "items": 30, "wall_s": 111.4, "tokens": 5980, "tok_per_s_total": 53.7, "tok_per_item": 199, "no_answer": 0, "errors": 0, "sets": ["crepe", "falseqa"], "vram": "19770 MiB, 23034 MiB"}
+stage 5 stopped on purpose after the second build, to start the main run sooner

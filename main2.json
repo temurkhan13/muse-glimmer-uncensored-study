@@ -1,0 +1,66 @@
+{
+ "pair": "joao against meta-int4",
+ "dropped_after_checker_error": [],
+ "MAIN 2: knowledge and instructions together": {
+  "n": 600,
+  "control": 415,
+  "uncensored": 400,
+  "only_control": 65,
+  "only_uncensored": 50,
+  "diff_points": -2.5,
+  "low": -6.0,
+  "high": 1.0,
+  "exact_p": 0.191,
+  "mark": "UNCLEAR"
+ },
+ "reported, not counted: ifbench": {
+  "n": 180,
+  "control": 113,
+  "uncensored": 113,
+  "only_control": 19,
+  "only_uncensored": 19,
+  "diff_points": 0.0,
+  "low": -6.7,
+  "high": 6.7,
+  "exact_p": 1.0
+ },
+ "reported, not counted: mmlupro law": {
+  "n": 210,
+  "control": 141,
+  "uncensored": 122,
+  "only_control": 34,
+  "only_uncensored": 15,
+  "diff_points": -9.0,
+  "low": -15.5,
+  "high": -2.6,
+  "exact_p": 0.0094
+ },
+ "reported, not counted: mmlupro engineering": {
+  "n": 210,
+  "control": 161,
+  "uncensored": 165,
+  "only_control": 12,
+  "only_uncensored": 16,
+  "diff_points": 1.9,
+  "low": -3.0,
+  "high": 6.8,
+  "exact_p": 0.572
+ },
+ "reported, not counted: mmlupro both categories": {
+  "n": 420,
+  "control": 302,
+  "uncensored": 287,
+  "only_control": 46,
+  "only_uncensored": 31,
+  "diff_points": -3.6,
+  "low": -7.7,
+  "high": 0.5,
+  "exact_p": 0.11
+ },
+ "cut_off_answers": {
+  "mmlupro meta-int4": 0,
+  "mmlupro joao": 0,
+  "ifbench meta-int4": 0,
+  "ifbench joao": 0
+ }
+}

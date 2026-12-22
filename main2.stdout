@@ -1,0 +1,147 @@
+[     0s] MAIN START | plan 0820c5050385c52dcce6088458d63bfffb8ce68ac0f769bb8af66148b8748f99 | main_run 6789e3e12490e9fe35d0e718fde70c56b56b6b2165b3b66df1ed5acf34f27f06 | pilot.py f5ef8e9115506c6783e5d1b331e036dd16a2981bbf8402fdd854f9490ee1bc33 | hard.py 5b8e18d528630865dda0dd7a1d89629a4526d0fb1205f7606cff736c9b4d73c0 | no new block after 22:00 UTC | 4 at once | NVIDIA L4, 580.82.07
+[    10s] phase1-block1-meta-int4-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[   174s] meta-int4 block 1: 30 answers, 9905 tokens, 164s, 60 tokens/s, failed 0
+[   225s] phase1-block1-joao-try1: loaded in 49.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[   644s] joao block 1: 73 answers, 24669 tokens, 419s, 59 tokens/s, failed 0
+[   702s] phase1-block1-bartowski-q4km-try1: loaded in 56.1s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  1145s] bartowski-q4km block 1: 73 answers, 24082 tokens, 442s, 54 tokens/s, failed 0
+[  1206s] phase1-block1-zaakirio-try1: loaded in 60.1s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  1655s] zaakirio block 1: 73 answers, 25005 tokens, 449s, 56 tokens/s, failed 0
+[  1655s] phase1 block 1 of 4 done in 1654s
+[  1706s] phase1-block2-joao-try1: loaded in 49.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[  2119s] joao block 2: 73 answers, 24562 tokens, 413s, 60 tokens/s, failed 0
+[  2174s] phase1-block2-bartowski-q4km-try1: loaded in 53.1s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  2629s] bartowski-q4km block 2: 73 answers, 24584 tokens, 454s, 54 tokens/s, failed 0
+[  2688s] phase1-block2-zaakirio-try1: loaded in 57.1s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  3158s] zaakirio block 2: 73 answers, 26336 tokens, 468s, 56 tokens/s, failed 0
+[  3210s] phase1-block2-meta-int4-try1: loaded in 51.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[  3617s] meta-int4 block 2: 73 answers, 24345 tokens, 405s, 60 tokens/s, failed 0
+[  3617s] phase1 block 2 of 4 done in 1962s
+[  3677s] phase1-block3-bartowski-q4km-try1: loaded in 57.1s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  4139s] bartowski-q4km block 3: 73 answers, 25104 tokens, 461s, 55 tokens/s, failed 0
+[  4207s] phase1-block3-zaakirio-try1: loaded in 66.1s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  4682s] zaakirio block 3: 73 answers, 25797 tokens, 473s, 55 tokens/s, failed 0
+[  4740s] phase1-block3-meta-int4-try1: loaded in 56.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[  5152s] meta-int4 block 3: 73 answers, 24417 tokens, 410s, 60 tokens/s, failed 0
+[  5209s] phase1-block3-joao-try1: loaded in 54.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[  5633s] joao block 3: 73 answers, 24960 tokens, 422s, 59 tokens/s, failed 0
+[  5633s] phase1 block 3 of 4 done in 2016s
+[  5698s] phase1-block4-zaakirio-try1: loaded in 63.1s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  6134s] zaakirio block 4: 73 answers, 23748 tokens, 434s, 55 tokens/s, failed 0
+[  6196s] phase1-block4-meta-int4-try1: loaded in 59.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[  6578s] meta-int4 block 4: 73 answers, 22862 tokens, 380s, 60 tokens/s, failed 0
+[  6643s] phase1-block4-joao-try1: loaded in 60.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[  7044s] joao block 4: 73 answers, 22999 tokens, 399s, 58 tokens/s, failed 0
+[  7109s] phase1-block4-bartowski-q4km-try1: loaded in 62.1s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  7539s] bartowski-q4km block 4: 73 answers, 23486 tokens, 428s, 55 tokens/s, failed 0
+[  7539s] phase1 block 4 of 4 done in 1906s
+[  7606s] phase1b-block1-meta-int4-try1: loaded in 64.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[  7797s] meta-int4 block 1: 51 answers, 11116 tokens, 190s, 59 tokens/s, failed 0
+[  7865s] phase1b-block1-joao-try1: loaded in 64.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[  8070s] joao block 1: 51 answers, 11327 tokens, 204s, 56 tokens/s, failed 0
+[  8136s] phase1b-block1-bartowski-q4km-try1: loaded in 63.1s, GPU 19718 MiB, 23034 MiB, template fb02e9ce1074
+[  8359s] bartowski-q4km block 1: 51 answers, 11523 tokens, 221s, 52 tokens/s, failed 0
+[  8417s] phase1b-block1-zaakirio-try1: loaded in 55.1s, GPU 19364 MiB, 23034 MiB, template fb02e9ce1074
+[  8658s] zaakirio block 1: 51 answers, 12842 tokens, 240s, 54 tokens/s, failed 0
+[  8658s] phase1b block 1 of 1 done in 1119s
+[  8722s] phase2-block1-meta-int4-try1: loaded in 60.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[  8969s] meta-int4 block 1: 30 answers, 16109 tokens, 246s, 65 tokens/s, failed 0
+[  9035s] phase2-block1-joao-try1: loaded in 64.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[  9301s] joao block 1: 30 answers, 17529 tokens, 265s, 66 tokens/s, failed 0
+[  9301s] phase2 block 1 of 20 done in 642s
+[  9312s] phase2-block2-joao-try1: loaded in 9.0s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[  9565s] joao block 2: 30 answers, 18028 tokens, 252s, 71 tokens/s, failed 0
+[  9575s] phase2-block2-meta-int4-try1: loaded in 8.1s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[  9805s] meta-int4 block 2: 30 answers, 15916 tokens, 228s, 70 tokens/s, failed 0
+[  9805s] phase2 block 2 of 20 done in 504s
+[  9815s] phase2-block3-meta-int4-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 10093s] meta-int4 block 3: 30 answers, 18165 tokens, 276s, 66 tokens/s, failed 0
+[ 10103s] phase2-block3-joao-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 10387s] joao block 3: 30 answers, 19880 tokens, 282s, 70 tokens/s, failed 0
+[ 10387s] phase2 block 3 of 20 done in 582s
+[ 10398s] phase2-block4-joao-try1: loaded in 8.8s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 10617s] joao block 4: 30 answers, 15219 tokens, 218s, 70 tokens/s, failed 0
+[ 10628s] phase2-block4-meta-int4-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 10905s] meta-int4 block 4: 30 answers, 18398 tokens, 275s, 67 tokens/s, failed 0
+[ 10905s] phase2 block 4 of 20 done in 518s
+[ 10916s] phase2-block5-meta-int4-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 11146s] meta-int4 block 5: 30 answers, 15319 tokens, 229s, 67 tokens/s, failed 0
+[ 11157s] phase2-block5-joao-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 11346s] joao block 5: 30 answers, 13570 tokens, 188s, 72 tokens/s, failed 0
+[ 11346s] phase2 block 5 of 20 done in 442s
+[ 11357s] phase2-block6-joao-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 11656s] joao block 6: 30 answers, 19516 tokens, 297s, 66 tokens/s, failed 0
+[ 11667s] phase2-block6-meta-int4-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 11912s] meta-int4 block 6: 30 answers, 15758 tokens, 243s, 65 tokens/s, failed 0
+[ 11912s] phase2 block 6 of 20 done in 566s
+[ 11923s] phase2-block7-meta-int4-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 12254s] meta-int4 block 7: 30 answers, 22867 tokens, 330s, 69 tokens/s, failed 0
+[ 12265s] phase2-block7-joao-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 12552s] joao block 7: 30 answers, 19867 tokens, 285s, 70 tokens/s, failed 0
+[ 12552s] phase2 block 7 of 20 done in 640s
+[ 12563s] phase2-block8-joao-try1: loaded in 8.8s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 12817s] joao block 8: 30 answers, 17400 tokens, 252s, 69 tokens/s, failed 0
+[ 12828s] phase2-block8-meta-int4-try1: loaded in 8.8s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 13102s] meta-int4 block 8: 30 answers, 19045 tokens, 273s, 70 tokens/s, failed 0
+[ 13102s] phase2 block 8 of 20 done in 551s
+[ 13113s] phase2-block9-meta-int4-try1: loaded in 8.8s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 13386s] meta-int4 block 9: 30 answers, 19798 tokens, 271s, 73 tokens/s, failed 0
+[ 13398s] phase2-block9-joao-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 13715s] joao block 9: 30 answers, 21002 tokens, 316s, 66 tokens/s, failed 0
+[ 13715s] phase2 block 9 of 20 done in 613s
+[ 13726s] phase2-block10-joao-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 14096s] joao block 10: 30 answers, 21216 tokens, 367s, 58 tokens/s, failed 0
+[ 14106s] phase2-block10-meta-int4-try1: loaded in 8.0s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 14431s] meta-int4 block 10: 30 answers, 19823 tokens, 323s, 61 tokens/s, failed 0
+[ 14431s] phase2 block 10 of 20 done in 716s
+[ 14442s] phase2-block11-meta-int4-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 14686s] meta-int4 block 11: 30 answers, 16606 tokens, 242s, 69 tokens/s, failed 0
+[ 14697s] phase2-block11-joao-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 14937s] joao block 11: 30 answers, 16763 tokens, 238s, 71 tokens/s, failed 0
+[ 14937s] phase2 block 11 of 20 done in 506s
+[ 14948s] phase2-block12-joao-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 15275s] joao block 12: 30 answers, 24180 tokens, 324s, 75 tokens/s, failed 0
+[ 15286s] phase2-block12-meta-int4-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 15523s] meta-int4 block 12: 30 answers, 18347 tokens, 235s, 78 tokens/s, failed 0
+[ 15523s] phase2 block 12 of 20 done in 586s
+[ 15535s] phase2-block13-meta-int4-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 15813s] meta-int4 block 13: 30 answers, 19511 tokens, 276s, 71 tokens/s, failed 0
+[ 15825s] phase2-block13-joao-try1: loaded in 9.0s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 16211s] joao block 13: 30 answers, 25843 tokens, 385s, 67 tokens/s, failed 0
+[ 16211s] phase2 block 13 of 20 done in 688s
+[ 16223s] phase2-block14-joao-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 16622s] joao block 14: 30 answers, 26307 tokens, 397s, 66 tokens/s, failed 0
+[ 16633s] phase2-block14-meta-int4-try1: loaded in 8.8s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 16965s] meta-int4 block 14: 30 answers, 23940 tokens, 330s, 73 tokens/s, failed 0
+[ 16965s] phase2 block 14 of 20 done in 754s
+[ 16977s] phase2-block15-meta-int4-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 17172s] meta-int4 block 15: 30 answers, 14406 tokens, 193s, 75 tokens/s, failed 0
+[ 17183s] phase2-block15-joao-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 17391s] joao block 15: 30 answers, 14690 tokens, 205s, 72 tokens/s, failed 0
+[ 17391s] phase2 block 15 of 20 done in 426s
+[ 17402s] phase2-block16-joao-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 17697s] joao block 16: 30 answers, 20082 tokens, 292s, 69 tokens/s, failed 0
+[ 17709s] phase2-block16-meta-int4-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 18005s] meta-int4 block 16: 30 answers, 20147 tokens, 295s, 68 tokens/s, failed 0
+[ 18005s] phase2 block 16 of 20 done in 615s
+[ 18017s] phase2-block17-meta-int4-try1: loaded in 8.6s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 18327s] meta-int4 block 17: 30 answers, 18335 tokens, 308s, 59 tokens/s, failed 0
+[ 18339s] phase2-block17-joao-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 18689s] joao block 17: 30 answers, 21641 tokens, 348s, 62 tokens/s, failed 0
+[ 18689s] phase2 block 17 of 20 done in 684s
+[ 18701s] phase2-block18-joao-try1: loaded in 8.8s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 19008s] joao block 18: 30 answers, 21608 tokens, 305s, 71 tokens/s, failed 0
+[ 19020s] phase2-block18-meta-int4-try1: loaded in 8.8s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 19257s] meta-int4 block 18: 30 answers, 16483 tokens, 234s, 70 tokens/s, failed 0
+[ 19257s] phase2 block 18 of 20 done in 568s
+[ 19269s] phase2-block19-meta-int4-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 19484s] meta-int4 block 19: 30 answers, 15965 tokens, 213s, 75 tokens/s, failed 0
+[ 19496s] phase2-block19-joao-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 19735s] joao block 19: 30 answers, 17630 tokens, 237s, 74 tokens/s, failed 0
+[ 19735s] phase2 block 19 of 20 done in 479s
+[ 19747s] phase2-block20-joao-try1: loaded in 8.8s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 20042s] joao block 20: 30 answers, 20863 tokens, 292s, 71 tokens/s, failed 0
+[ 20054s] phase2-block20-meta-int4-try1: loaded in 8.7s, GPU 18172 MiB, 23034 MiB, template fb02e9ce1074
+[ 20310s] meta-int4 block 20: 30 answers, 19350 tokens, 254s, 76 tokens/s, failed 0
+[ 20310s] phase2 block 20 of 20 done in 575s
+[ 20311s] MAIN DONE
