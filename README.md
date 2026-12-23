@@ -3,6 +3,8 @@
 A blind comparison by Temur Khan, December 2026. Two community "uncensored" builds of Muse Glimmer
 1.5 30B, each tested against an unmodified build in the same format: 3,772 answers in all.
 
+[Browse the results on Hugging Face](https://huggingface.co/datasets/temurkhan13/muse-glimmer-1.5-uncensored-comparison) · [Read the write-up](https://temhan.dev/posts/uncensored-muse-glimmer/)
+
 **joaoalvarenga against Meta (INT4-Q4_K)**
 
 | Check | Meta, unmodified | joaoalvarenga, uncensored | Verdict |
